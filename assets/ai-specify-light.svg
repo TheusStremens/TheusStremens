@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 170" width="215" height="170" role="img" aria-label="1. Specify: Clear requirements and constraints">
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.bob{animation:bob 4.5s ease-in-out infinite alternate}@keyframes bob{from{transform:translateY(-4px) rotate(-1.5deg)}to{transform:translateY(5px) rotate(1.5deg)}}
+.prop{animation:prop .5s linear infinite alternate}@keyframes prop{from{transform:scaleY(1)}to{transform:scaleY(.25)}}
+.eye{animation:eye 6s infinite}@keyframes eye{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="213" height="168" rx="12" fill="#f3fbfa" stroke="#b7dcd9" stroke-width="1.5"/><circle cx="107.5" cy="48" r="32" fill="#d5f1ee"/><g transform="translate(107.5 48)" fill="none" stroke="#0f7f83" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="-13" y="-16" width="26" height="33" rx="4"/><path d="M-5 -16V-20H5V-16" stroke="#d6478a"/><path d="M-7 -5L-5 -3L-1 -8M4 -5H7M-7 6L-5 8L-1 3M4 6H7"/></g><g text-anchor="middle"><text x="107.5" y="106" font-size="18" font-weight="700" fill="#0b3444">1. Specify</text><text x="107.5" y="129" font-size="14" fill="#3f6470">Clear requirements</text><text x="107.5" y="149" font-size="14" fill="#3f6470">and constraints</text></g>
+</svg>
