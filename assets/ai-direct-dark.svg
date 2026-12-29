@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 170" width="215" height="170" role="img" aria-label="2. Direct: Prompts with the right context">
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.bob{animation:bob 4.5s ease-in-out infinite alternate}@keyframes bob{from{transform:translateY(-4px) rotate(-1.5deg)}to{transform:translateY(5px) rotate(1.5deg)}}
+.prop{animation:prop .5s linear infinite alternate}@keyframes prop{from{transform:scaleY(1)}to{transform:scaleY(.25)}}
+.eye{animation:eye 6s infinite}@keyframes eye{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="213" height="168" rx="12" fill="#0f1f2c" stroke="#24485c" stroke-width="1.5"/><circle cx="107.5" cy="48" r="32" fill="#12344a"/><g transform="translate(107.5 48)" fill="none" stroke="#5fe3cd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle r="17"/><path d="M7 -8L3 3L-7 8L-3 -3Z" fill="#ff8fb8" stroke="#ff8fb8"/></g><g text-anchor="middle"><text x="107.5" y="106" font-size="18" font-weight="700" fill="#eefaf8">2. Direct</text><text x="107.5" y="129" font-size="14" fill="#a5c3cc">Prompts with the</text><text x="107.5" y="149" font-size="14" fill="#a5c3cc">right context</text></g>
+</svg>
